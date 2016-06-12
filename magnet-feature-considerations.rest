@@ -11,8 +11,8 @@ already
 
 yet
 
-- iptable
-- iproute
+- iptables (as a firewall)
+- iproute (as a router)
 - vxlan tunneling
 - dnsmasq
 - open vswitch

@@ -38,9 +38,8 @@ yet
 web api
 --------
 
-should be implemented with websocket+jsonrpc
-
 already
+
 - create, delete, get-topology
 
 yet

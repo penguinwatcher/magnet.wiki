@@ -41,10 +41,11 @@ web api
 should be implemented with websocket+jsonrpc
 
 already
+- create, delete, get-topology
 
 yet
 
-- create, delete, update, get-topology
+- update-topology
 - list-available-apps
 - create, delete, update, get-channel
 - list-channels
@@ -66,4 +67,3 @@ yet
 
 - web api operation
 - topology viewer
-

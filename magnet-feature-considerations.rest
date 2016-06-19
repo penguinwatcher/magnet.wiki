@@ -8,12 +8,12 @@ already
 
 - simple command
 - ip helper
+- vxlan tunneling (for channel)
 
 yet
 
 - iptables (as a firewall)
 - iproute (as a router)
-- vxlan tunneling
 - dnsmasq
 - open vswitch
 
